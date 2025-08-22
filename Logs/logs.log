@@ -41,9 +41,3 @@
 08-22-2025 09:34:38 AM - custom_logger - test_login.py | INFO : ************ test_negative_username PASSED ************
 08-22-2025 09:34:41 AM - custom_logger - test_login.py | INFO : ************ test_login_positive PASSED ************
 08-22-2025 10:03:07 AM - custom_logger - test_login.py | INFO : ************ test_negative_username STARTED ************
-08-22-2025 10:03:07 AM - custom_logger - test_login.py | INFO : ************ Test001Login ************
-08-22-2025 10:03:07 AM - custom_logger - test_login.py | INFO : ************ test_verify_login_page_title STARTED ************
-08-22-2025 10:03:07 AM - custom_logger - test_login.py | INFO : ************ test_login_positive STARTED ************
-08-22-2025 10:03:14 AM - custom_logger - test_login.py | INFO : ************ test_verify_login_page_title PASSED ************
-08-22-2025 10:03:20 AM - custom_logger - test_login.py | INFO : ************ test_negative_username PASSED ************
-08-22-2025 10:03:25 AM - custom_logger - test_login.py | INFO : ************ test_login_positive PASSED ************
